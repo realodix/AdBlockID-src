@@ -196,6 +196,12 @@ doroni.me,doronime.id##+js(set, showAds, true)
 ! Annoyance
 doroni.me,doronime.id##.Popup
 ! -----------------------------------------------
+! Filmkita21
+! -----
+/banners/*$domain=biolake.org|buktijackpot.net|hakafe.com|kitafilmhost.com|layarindo.bar|nontonfilm.im|sukasex.tv
+biolake.org,buktijackpot.net,filmkita21.com,hakafe.com,kitafilmhost.com,layarindo.bar,nontonfilm.im,sukasex.tv##.cgb7-overlay
+biolake.org,buktijackpot.net,filmkita21.com,hakafe.com,kitafilmhost.com,layarindo.bar,nontonfilm.im,sukasex.tv##html, body:style(overflow: auto!important; position: unset!important;)
+! -----------------------------------------------
 ! JuraganFilm https://linktr.ee/jflink, https://juragan.info/
 ! juraganfilm.com (at) gmail [dot] com
 ! -----
