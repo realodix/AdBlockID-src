@@ -47,6 +47,7 @@ title =~ /sex (cam|movie|video)/i
 *://*.cfake.com/*
 *://*.cherrypop.ai/*
 *://*.cliphotss.com/*
+*://*.copro.pw/*
 *://*.creampie.kim/*
 *://*.creampieinasia.com/*
 *://*.cute-asians.com/*
@@ -66,6 +67,7 @@ title =~ /sex (cam|movie|video)/i
 *://*.fapcat.com/*
 *://*.faphouse.com/*
 *://*.fapnado.com/*
+*://*.fapvid.com/*
 *://*.filmnudes.com/*
 *://*.forhertube.com/*
 *://*.freexcafe.com/*
@@ -133,6 +135,7 @@ title =~ /sex (cam|movie|video)/i
 *://*.peekvids.com/*
 *://*.pictoa.com/*
 *://*.playvids.com/*
+*://*.poopeegirls.com/*
 *://*.porzo.com/*
 *://*.puretaboo.com/*
 *://*.pussyboy.net/*
@@ -188,6 +191,8 @@ title =~ /sex (cam|movie|video)/i
 *://*.vintagecuties.com/*
 *://*.vipxnxx.com/*
 *://*.viralbf9.com/*
+*://*.vjav.blog/*
+*://*.voyeurhit.com/*
 *://*.wav.tv/*
 *://*.whatcams.com/*
 *://*.whoreshub.com/*
