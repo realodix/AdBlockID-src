@@ -400,12 +400,16 @@ komikdewasa.mom,komikindo.fit,komikindo1.*,komikindo2.*,komikindo3.*,komikindo4.
 ||shngm.id/*.gif
 shinigami.*##.bg-base-card:has(> .flex > .inline > a:has-text(/ads@shinigami./i))
 shinigami.*##.bg-base-card:has(> a > img[alt*="-ad-"])
+shinigami.mx##.strata-stack:has(> [style="--tile-w: 728px;"])
 shinigami.*,shinigamitoon.*##a[target*="blank"]:has(> img)
 /shinigami0\d+\.com/##a[target*="blank"]:has(> img)
 ! /wp-content/plugins/halfdata-green-popups/*$domain=shinigami.*|shinigami01.*|shinigami02.*|shinigami03.*|shinigami04.*|shinigami05.*|shinigami06.*|shinigami07.*|shinigamitoon.*
 ! /wp-content/plugins/halfdata-green-popups/*$domain=/shinigami0\d+\.com/
+shinigami.*##.fixed[data-state="open"]
 shinigami.*,shinigamitoon.*##+js(aopr, lepopup_vars)
 /shinigami0\d+\.com/##+js(aopr, lepopup_vars)
+! scrollbar
+shinigami.mx##html, body:style(overflow: auto!important; position: unset!important; scrollbar-width: unset!important; overscroll-behavior: unset!important)
 ! -----------------------------------------------
 ! Layar Otaku
 ! https://landing.layarotaku.id/ | https://v3.layarwibu.com/ | https://www.layarecchi.com/
