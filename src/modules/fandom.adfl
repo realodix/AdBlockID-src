@@ -59,7 +59,6 @@ cinemakeren6.id##.lna-livescore-home-tabs-widget
 gudangmovies21.cv##.menu-banner
 gudangmovies21.cv##.middle-banner
 filem21.org##.mobile-banner
-nomat.*##.popup
 gudangmovies21.cv##.ptbanner
 nomat.*##.section > a [src*=".gif"]
 cinemakeren6.id##.slot-machine-wrapper
@@ -124,6 +123,7 @@ komikpoi.com###wp-iklan-overlay
 animekompi.sbs##.ays-pb-modals
 animekompi.sbs##.float-ad-overlay
 kuramanime.*##.player-overplay
+nomat.*##.popup
 jeniusplay.com##.pppppup
 godriveplayer.net,jeniusplay.com##.pppx
 kaitoani.org##.video-content > #guzusukdcuw
