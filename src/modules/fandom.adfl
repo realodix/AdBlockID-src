@@ -399,6 +399,7 @@ komikdewasa.mom,komikindo.fit,komikindo1.*,komikindo2.*,komikindo3.*,komikindo4.
 ! https://github.com/realodix/AdBlockID/issues/1808
 ! https://github.com/realodix/AdBlockID/issues/1810
 ! -----
+||authz.my/media/*.gif$3p,image
 ||shngm.id/*.gif
 shinigami.*##.bg-base-card:has(> .flex > .inline > a:has-text(/ads@shinigami./i))
 shinigami.*##.bg-base-card:has(> a > img[alt*="-ad-"])
