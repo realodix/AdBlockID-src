@@ -1682,6 +1682,7 @@ jalurinfosulbar.id
 jalurnews.com
 jambidaily.com
 jambidalamberita.id
+jambihariini.com
 jambiline.com
 jambinet.id
 jambinews.id
