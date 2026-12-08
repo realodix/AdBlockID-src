@@ -224,7 +224,10 @@ juragan.*#@#.idmuvi-topbanner
 ! kuronimenet.tv@gmail.com
 ! -----
 kuronime.sbs###overplay
+kuronime.sbs##.fixed:has([aria-label="Sponsor"])
 kuronime.sbs##.kln
+kuronime.sbs##a[rel~="sponsored"]
+kuronime.sbs##aside[aria-label="Sponsor"]
 kuronime.sbs##div[id^="teaser"]
 ! -----------------------------------------------
 ! NontonAnimeID
