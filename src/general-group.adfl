@@ -771,12 +771,13 @@ livesports044.com,livesports055.com,livesports077.com,livesports088.com##body:st
 ! https://github.com/AdguardTeam/AdguardFilters/issues/171649
 ! -----
 rbtv77.im###divFLRAbottom
-fctv33.*,fctv33go.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*,rbtvplus.*##*:style(scrollbar-width: thin!important;)
+fctv33.*,fctv33go.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*,rbtvplus.*,superabbit77hd.*##*:style(scrollbar-width: thin!important;)
 fctv33.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*##:matches-path(/id) div:matches-css(position: fixed):has(> img)
 fctv33.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*##:matches-path(/id) div:matches-css(position: relative):has(> img + div:matches-css(position: absolute))
 fctv33.*,fctv33hd.*,fctv77.*,rbsports77.*,rbsports77hd.*,rbtv77.*##:matches-path(/id) iframe + div:matches-css(position: absolute):has(> img)
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|shop|skin|study|top|vip|website|xyz|yachts)/##*:style(scrollbar-width: thin!important;)
-/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|shop|skin|study|top|vip|website|xyz|yachts)/##.czlll-rlselse
+/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##*:style(scrollbar-width: thin!important;)
+/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##.czlll-rlselse
+/rbtvplus\d+\.(com|autos|baby|beer|best|blog|bond|buzz|casa|cfd|click|courses|cyou|hair|help|homes|info|ink|lat|lol|makeup|mom|one|online|pics|quest|rest|sbs|shop|skin|study|top|vip|website|xyz|yachts)/##[class^="nav-"] a.item:not([href])
 ! rbtv77.*##:matches-path(/id) div:matches-css(position: relative):has(> div:matches-css(position: absolute):has(> img) + img)
 ! fctv77.*,rbsports77.*,rbtv77.*,rbtvplus01.*##:matches-path(/id) img:style(width: auto!important;)
 ! @@/ban300.html$script,xhr,domain=rbtv77.*
