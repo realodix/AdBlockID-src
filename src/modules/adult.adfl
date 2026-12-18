@@ -113,6 +113,7 @@ rumahparaperjaka.*,rumahperjaka.*##.elementor-popup-modal
 nontonjavid.net##.popbox
 gocrot.me,gocrot.org##.popup-cr7
 colflix.com##.wps-player__logo-watermark
+bigdood.asia##[style^="position: fixed; top: 0px; left: 0px;"]
 dodl.pages.dev##[style^="position: fixed;"]
 berbagi.app##div:matches-css(position: fixed)
 pusatporn18.com,sibinor.fun##+js(aeld, /^(?:load|click)$/, popMagic)
