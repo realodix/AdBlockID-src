@@ -17,6 +17,7 @@
 ||sukajavid.net/assets/images/banner/
 !
 /wp-content/uploads/*$media,redirect=noopmp4-1s,to=nokephub.*
+||dicrotin.bond/iklan2gbt.mp4$media,redirect=noopmp4-1s
 ||digitaloceanspaces.com/nokephub/$media,redirect=noopmp4-1s
 ||lockerimage.com^*.mp4$3p,media,redirect=noopmp4-1s
 ||r2.dev/*.mp4$media,redirect=noopmp4-1s,domain=nokephub.*
