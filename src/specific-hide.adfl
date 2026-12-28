@@ -384,6 +384,7 @@ tvrinews.com##.lg_ads
 harianberita.id,marjinal.id,metronusantaranews.com,patriotnews.id,portal-islam.com,westjavatoday.com##.logo-banner .pull-right
 dianisa.com##.main-advertisement
 rodagilas.com,technologyindonesia.id##.masthead-header-banner
+indonesianow.co##.megabillboard
 lokerjakarta.id##.mobile-view-banner
 formasnews.com##.mom-e3lan
 formasnews.com##.momizat-ads
@@ -855,7 +856,7 @@ timesindonesia.co.id##div:matches-css(width: 336px):matches-css(height: 280px)
 industry.co.id##div:matches-css(width: 400px):matches-css(height: 300px)
 industry.co.id##div:matches-css(width: 400px):matches-css(height: 350px)
 gamebrott.com,hukumonline.com##div:matches-css(width: 728px):matches-css(height: 90px)
-timesindonesia.co.id##div:matches-css(width: 970px):matches-css(height: 250px)
+indonesianow.co,timesindonesia.co.id##div:matches-css(width: 970px):matches-css(height: 250px)
 balipost.com,gamebrott.com##div:matches-css(width: 970px):matches-css(height: 90px)
 sambar.id##img[data-original-width="1000"][data-original-height="250"]
 jejakhukumindonesia.com##img[data-original-width="1280"][data-original-height="194"]

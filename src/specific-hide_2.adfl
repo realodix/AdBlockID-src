@@ -155,6 +155,7 @@ independennews.com##aside .widget:has(video[style="max-width: 100%; height: auto
 !
 ! EMPTY ADS PLACEHOLDERS
 ! ------------------------------------------------------------------------------
+indonesianow.co###mediumrectangle1-placeholder
 bukamata.id,technonesia.id##.a-wrap:has(> .label:has-text(/adv/i))
 narasi.tv##.before\:content-\[\'Advertisement\'\]
 hapusakun.com##.code-block:has-text(/adv/i)
