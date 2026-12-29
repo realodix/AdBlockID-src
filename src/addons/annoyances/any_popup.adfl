@@ -17,7 +17,7 @@ sahijab.com###firebase-popup
 gemarnews.com,pituruhnews.com,polriwatchnews.com###myNotification
 pasbana.com###myNotification:has(> #update-box)
 langit7.id###notify
-beautynesia.id,cxomedia.id###pnot
+beautynesia.id,cxomedia.id,haibunda.com###pnot
 borneoflash.com###pushPromptOverlay
 journalarta.com##.ja-wpush-show
 suara.com##.notification-banner
