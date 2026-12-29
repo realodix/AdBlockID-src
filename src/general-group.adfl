@@ -350,7 +350,7 @@ cnbcindonesia.com##.stickystatic
 cnbcindonesia.com##[style*="margin-top:24px;margin-bottom: 24px; margin-left:-18px;margin-right: -18px; padding-bottom: 12px;"]
 cnnindonesia.com##article .picdetail > .inbetween:has(> amp-ad)
 detik.com##body > div:matches-css(min-height: 150px):has(> center > [id^="div-gpt-ad-"])
-cnnindonesia.com##body:style(padding-top: unset !important;)
+cnnindonesia.com,detik.com##body:style(padding-top: unset !important;)
 cnbcindonesia.com##div:matches-css(background-size: 728px 90px)
 cnbcindonesia.com##div:matches-css(background-size: 970px 250px)
 cnbcindonesia.com##div:matches-css(background-size: 970px 50px)
