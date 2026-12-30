@@ -418,7 +418,7 @@ shinigami.*##.fixed[data-state="open"]:has([href][rel*="nofollow"])
 shinigami.*,shinigamitoon.*##+js(aopr, lepopup_vars)
 /shinigami0\d+\.com/##+js(aopr, lepopup_vars)
 ! scrollbar
-shinigami.mx##html, body:style(overflow: auto!important; position: unset!important; scrollbar-width: unset!important; overscroll-behavior: unset!important)
+shinigami.mx##html, body:style(scrollbar-width: unset!important; overscroll-behavior: unset!important)
 ! -----------------------------------------------
 ! Layar Otaku
 ! https://landing.layarotaku.id/ | https://v3.layarwibu.com/ | https://www.layarecchi.com/
